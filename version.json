@@ -1,0 +1,18 @@
+{
+    "schemaVersion":  1,
+    "packageName":  "tw.lift.personal",
+    "versionCode":  6,
+    "versionName":  "0.6",
+    "minAndroidSdk":  30,
+    "publishedAt":  "2027-01-01",
+    "apkSizeBytes":  110571655,
+    "sha256":  "d85f573a55da916ec86cfcb47222cd542aaaede8e2b843e7c43a97e4da5c5eff",
+    "apkUrl":  "https://github.com/howard0624/lift-releases/releases/download/v0.6-b6/Lift-v0.6-b6-debug.apk",
+    "releaseNotes":  "Wave 1｜介面與操作拋光：移除按鈕按壓灰框、升級液態玻璃滑動底部選單、修正品牌清單捲動與更換器材下拉餘力\nWave 2｜組間休息升級：新增最後 5 秒倒數提醒與下一組目標重量／次數即時預告\nWave 3｜無線更新與資料守護：新增 Liquid Glass 軟體更新中心（SHA-256 與簽章相容性驗證）與本地 JSON 訓練資料備份還原\nWave 4｜永久無線更新上線：預設串接 GitHub Pages + GitHub Releases 官方端點，覆蓋安裝完整保留所有訓練紀錄",
+    "changelog":  [
+                      "Wave 1｜介面與操作拋光：移除按鈕按壓灰框、升級液態玻璃滑動底部選單、修正品牌清單捲動與更換器材下拉餘力",
+                      "Wave 2｜組間休息升級：新增最後 5 秒倒數提醒與下一組目標重量／次數即時預告",
+                      "Wave 3｜無線更新與資料守護：新增 Liquid Glass 軟體更新中心（SHA-256 與簽章相容性驗證）與本地 JSON 訓練資料備份還原",
+                      "Wave 4｜永久無線更新上線：預設串接 GitHub Pages + GitHub Releases 官方端點，覆蓋安裝完整保留所有訓練紀錄"
+                  ]
+}

@@ -1,18 +1,17 @@
 {
   "schemaVersion": 1,
   "packageName": "tw.lift.personal",
-  "versionCode": 9,
-  "versionName": "0.9",
+  "versionCode": 10,
+  "versionName": "1.0",
   "minAndroidSdk": 30,
   "publishedAt": "2027-01-02",
-  "apkSizeBytes": 112184721,
-  "sha256": "836b8a38dd44162dc912c0c190f1b7873693188cc9cfdd67c25b24e36c7fcee7",
-  "apkUrl": "https://github.com/howard0624/lift-releases/releases/download/v0.9-b9/Lift-v0.9-b9-debug.apk",
-  "releaseNotes": "首頁與週曆以實際訓練日期顯示完成、部分完成與多次加練。\n改練／補登可跨週選課表，補登不啟動組間倒數，新增紀錄保留原有實績。\n同動作同器材達標後可勾選本次動態目標。加重需先設定次數上下限與器材增量，兩個不同訓練日達標後才建議。\n保留手動目標，週日換週，匯出記錄採用依據，避免重複加重。",
+  "apkSizeBytes": 112438289,
+  "sha256": "945eb929d8f421f7671ecc64ff30c160df2088caa49b712aeaeeb8f37f6e0b5d",
+  "apkUrl": "https://github.com/howard0624/lift-releases/releases/download/v1.0-b10/Lift-v1.0-b10-debug.apk",
+  "releaseNotes": "新增歷史月曆、自訂日期、肌群統計及五種進步曲線。用 Android 選檔器選取 Google Drive 或本機的相容分部位訓練 TXT，預覽確認後只加入手機，不回傳。舊格式不符、衝突或加總異常的資料會略過。",
   "changelog": [
-    "首頁與週曆以實際訓練日期顯示完成、部分完成與多次加練。",
-    "改練／補登可跨週選課表，補登不啟動組間倒數，新增紀錄保留原有實績。",
-    "同動作同器材達標後可勾選本次動態目標。加重需先設定次數上下限與器材增量，兩個不同訓練日達標後才建議。",
-    "保留手動目標，週日換週，匯出記錄採用依據，避免重複加重。"
+    "新增歷史月曆、自訂日期、肌群統計及五種進步曲線。",
+    "用 Android 選檔器選取 Google Drive 或本機的相容分部位訓練 TXT，預覽確認後只加入手機，不回傳。",
+    "舊格式不符、衝突或加總異常的資料會略過。"
   ]
 }
